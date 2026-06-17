@@ -1,0 +1,5 @@
+Las Vegas [lɑs ˈveɪgəs] ist die größte Stadt im US-Bundesstaat Nevada und Verwaltungssitz des Clark County. Das U.S. Census Bureau hat bei der Volkszählung 2020 eine Einwohnerzahl von 641.903[2] ermittelt.
+
+Die Stadt ist das Zentrum der gleichnamigen Metropolregion mit rund 2,3 Millionen Einwohnern und eine der weltweit am meisten besuchten Städte.[3][4] Der Name stammt aus dem Spanischen und bedeutet „Die Auen“ oder „Die Wiesen“. Las Vegas ist das kulturelle, infrastrukturelle und wirtschaftliche Zentrum Nevadas und eine der am schnellsten wachsenden Städte der Vereinigten Staaten.[5]
+
+Seit der Legalisierung des Glücksspiels in den 1930er Jahren hat sich Las Vegas als touristisches Zentrum von internationaler Bedeutung entwickelt. Siedelten sich zunächst einfache Spielbanken an, ist Las Vegas heute von luxuriösen Hotelkomplexen mit großen Casinos und Freizeitangeboten geprägt. Wegen der besonderen Gesetze zur Eheschließung in Nevada entstanden außerdem viele Wedding Chapels in der Stadt.
